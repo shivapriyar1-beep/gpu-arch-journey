@@ -1,0 +1,15 @@
+Basic:
+GPU vs CPU: GPU performs computations in parallel unlike CPU. CPU handles multiple tasks with a set of relatively less number of cores.
+GPU isn't faster than CPU and more computational capability due to parallelism. However Parallelism limited when there is data dependancy.
+Data analytics, AI model training, Graphics.
+GPU for parallel workloads. GPU architecture- design of the processor.
+Transistors are electronic switches, building blocks that drive logic and memory circuits - functional circuits - compuatations.
+
+H100
+80 billion transistors.
+4 nm TSMC.
+data centre accelerator designed to perform large scale AI and computational workloads.
+
+AI: Training AI models
+Data analytics: Process large amount of data
+HPC: High performance computations (scientific simulations)
