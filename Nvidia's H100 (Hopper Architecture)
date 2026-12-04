@@ -13,3 +13,11 @@ data centre accelerator designed to perform large scale AI and computational wor
 AI: Training AI models
 Data analytics: Process large amount of data
 HPC: High performance computations (scientific simulations)
+
+H100 - GPU - Streaming multiprocessors (SM) 
+CUDA cores - Tensor cores - Warp schedulers - Register files - Residant warps
+Thread? Warp? 
+CUDA vs Tensor
+Register and occupancy
+Warp scheduling and latency hiding
+
