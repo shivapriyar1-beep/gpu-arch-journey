@@ -1,0 +1,5 @@
+1. What is the difference between a thread and a warp?
+2. What is the difference between CUDA cores and Tensor Cores?
+3. Why can higher register usage reduce occupancy?
+4. How does warp scheduling hide memory latency?
+5. Why are independent operations easier to parallelize?
